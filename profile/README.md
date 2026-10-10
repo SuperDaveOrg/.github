@@ -21,4 +21,4 @@ Most of what's here shares one bias: **your data stays on your machine.** No acc
 - **[davekoons.com](https://davekoons.com)** — background, selected work, and résumé
 - **[LinkedIn](https://www.linkedin.com/in/dave-koons-bba37917b/)**
 
-Everything public here is MIT licensed.
+Everything public here is MIT or GPL-3.0 licensed.
